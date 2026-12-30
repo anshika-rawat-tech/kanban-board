@@ -7,10 +7,16 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header class="app-header">
     <h1>Task Board</h1>
+
     <form class="task-form">
-      <label>Task <input type="text" name="title" placeholder="What needs doing?"></label>
+      <label>Task
+        <input type="text" name="title"
+          placeholder="What needs doing?">
+      </label>
+
       <label>Priority
         <select name="priority">
           <option value="low">Low</option>
@@ -18,67 +24,82 @@
           <option value="high">High</option>
         </select>
       </label>
+
       <button type="button">Add task</button>
     </form>
   </header>
 
   <main class="board">
+
+    <!-- To Do -->
     <section class="column" aria-labelledby="col-0">
       <h2 id="col-0">To Do <span class="task-count">(2)</span></h2>
+
       <ul class="task-list">
         <li class="task-card priority-high">
           <h3 class="task-title">Sketch the portfolio homepage</h3>
           <p class="task-meta">
             <span class="priority-label">High</span>
-            <span>Due <time datetime="2026-12-28">28 Dec</time></span>
+            <span>Due <time datetime="2027-01-05">05 Jan</time></span>
           </p>
         </li>
-        <li class="task-card priority-low">
+
+        <li class="task-card priority-medium">
           <h3 class="task-title">Collect project screenshots</h3>
           <p class="task-meta">
-            <span class="priority-label">Low</span>
-            <span>Due <time datetime="2027-01-04">4 Jan</time></span>
+            <span class="priority-label">Medium</span>
+            <span>Due <time datetime="2027-01-10">10 Jan</time></span>
           </p>
         </li>
       </ul>
     </section>
+
+    <!-- In Progress -->
     <section class="column" aria-labelledby="col-1">
       <h2 id="col-1">In Progress <span class="task-count">(2)</span></h2>
+
       <ul class="task-list">
         <li class="task-card priority-high">
           <h3 class="task-title">Build the Kanban layout</h3>
           <p class="task-meta">
             <span class="priority-label">High</span>
-            <span>Due <time datetime="2026-12-27">27 Dec</time></span>
+            <span>Due <time datetime="2026-12-30">30 Dec</time></span>
           </p>
-         <li class="task-card priority-low">
+        </li>
+
+        <li class="task-card priority-low">
           <h3 class="task-title">Online Food Project</h3>
           <p class="task-meta">
             <span class="priority-label">Low</span>
-            <span>Due <time datetime="2026-01-15">15 Jan</time></span>
+            <span>Due <time datetime="2027-01-15">15 Jan</time></span>
           </p>
         </li>
       </ul>
     </section>
+
+    <!-- Done -->
     <section class="column" aria-labelledby="col-2">
       <h2 id="col-2">Done <span class="task-count">(2)</span></h2>
+
       <ul class="task-list">
         <li class="task-card priority-medium">
           <h3 class="task-title">Set up Git repository</h3>
           <p class="task-meta">
             <span class="priority-label">Medium</span>
-            <span>Due <time datetime="2026-12-22">22 Dec</time></span>
+            <span>Due <time datetime="2027-01-08">08 Jan</time></span>
           </p>
         </li>
+
         <li class="task-card priority-low">
           <h3 class="task-title">Read about semantic HTML</h3>
           <p class="task-meta">
             <span class="priority-label">Low</span>
-            <span>Due <time datetime="2026-12-23">23 Dec</time></span>
+            <span>Due <time datetime="2027-01-20">20 Jan</time></span>
           </p>
         </li>
       </ul>
     </section>
+
   </main>
 
   <script src="script.js"></script>
